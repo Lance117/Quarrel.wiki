@@ -1,5 +1,5 @@
 # Database Schema
-`todo: users and channels have a many-to-many relationship. Should create join table so channels reference members, and users can reference their channels`
+
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
@@ -37,3 +37,12 @@
 | `updated_at`      | datetime  | not null                       |
 
 + index on `:channel_name, unique: true`
+
+## `memberships` (join table)
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `user_id`        | string    | not null |
+| `channel_id`           | string    | not null |         
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |

@@ -1,5 +1,5 @@
 # MVP List
-Dark Mode Slack (a Slack clone) is a messaging app that allows users to join channels, send messages in channels, and directly message another user.
+Dark Mode Slack (a Slack clone) is a messaging app that allows users to join and add channels, send messages in channels, and directly message another user.
 
 ### 1. Build front-end components
 * Sidebar - nav team header (team name, username) and sidebar list (channel section + channel names, direct messages section + usernames)
@@ -15,3 +15,7 @@ Dark Mode Slack (a Slack clone) is a messaging app that allows users to join cha
 ### 3. Real-time messaging
 * Users can send messages to channels
 * Users can directly message other users
+
+### 4. Other features
+* Users can create channels
+* Users can edit and delete their messages

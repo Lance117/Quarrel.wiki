@@ -1,7 +1,7 @@
 Welcome to the Dark-Mode-Slack wiki!
 
 ## Design Documents
-[Dark Mode Slack Live Page](https://github.com/LanceSanity/Dark-Mode-Slack) `work in progress`
+[Dark Mode Slack Live Page](https://dark-mode-slack.herokuapp.com/#/)
 * [MVP List](https://github.com/LanceSanity/Dark-Mode-Slack/wiki/MVP-List)
 * [Schema](https://github.com/LanceSanity/Dark-Mode-Slack/wiki/Schema)
 * [Sample State](https://github.com/LanceSanity/Dark-Mode-Slack/wiki/Sample-State)
